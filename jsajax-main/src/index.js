@@ -11,6 +11,7 @@ import CanvasExample from './pages/CanvasExample.vue';
 import WebApis from './pages/WebApis.vue';
 import LeafLet from './pages/LeafLet.vue';  
 import Chat from './pages/Chat.vue';
+import Button from './pages/Button.vue';
 
 const routes = [
   { path: '/', component: ToDo, name: 'ToDo' },
@@ -22,6 +23,7 @@ const routes = [
   { path: '/web-apis', component: WebApis, name: 'WebApis' },
   { path: '/leaflet', component: LeafLet, name: 'LeafLet' },
   { path: '/chat', component: Chat, name: 'Chat' },
+  { path: '/buttons', component: Button, name: 'Button' },
 ];
 
 export const router = createRouter({
